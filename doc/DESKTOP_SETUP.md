@@ -82,6 +82,7 @@ params.sni=your-server.com             # just set it the same as remoteHost
 # Local Concurrent Proxy Listeners
 params.localHost=127.0.0.1
 params.localPort=1080                  # Local SOCKS5 listener (Supports FTP via UDP Relay)
+params.udpPort=1081                    # Local UDP listener (UDP is supported via SOCKS5 UDP relay)
 params.httpPort=8080                   # Local HTTP/HTTPS listener (Blind forwarding)
 
 # Infrastructure Assets
